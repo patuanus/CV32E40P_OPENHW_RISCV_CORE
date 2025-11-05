@@ -1,0 +1,21 @@
+ 
+****************************************
+Report : clocks
+Design : riscv_core
+Version: L-2016.03-SP1
+Date   : Sun Oct 19 19:16:33 2025
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+CLK_I            4.00   {0 2}                         {clk_i}
+s_clk          100.00   {0 50}                        {scan_clk}
+--------------------------------------------------------------------------------
+1

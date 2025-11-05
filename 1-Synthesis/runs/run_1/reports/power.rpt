@@ -1,0 +1,52 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : riscv_core
+Version: L-2016.03-SP1
+Date   : Sun Oct 19 19:16:33 2025
+****************************************
+
+
+Library(s) Used:
+
+    saed14rvt_ss0p6vm40c (File: /opt/PDK/PDK/SAED14nm_PDK_12142021/SAED14nm_EDK_06052019/stdcell_rvt/db_nldm/saed14rvt_ss0p6vm40c.db)
+
+
+Operating Conditions: ss0p6vm40c   Library: saed14rvt_ss0p6vm40c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+riscv_core             16000             saed14rvt_ss0p6vm40c
+
+
+Global Operating Voltage = 0.6  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+riscv_core                              150.745  284.746 3.93e+04  435.530 100.0
+  if_stage_i_prefetch_32_prefetch_buffer_i_fifo_i (riscv_fetch_fifo_test_1)
+                                          3.590   23.281 2.32e+03   26.874   6.2
+  ex_stage_i_alu_i (riscv_alu_SHARED_INT_DIV0_FPU0_test_1)
+                                         10.712   18.422 3.81e+03   29.138   6.7
+  ex_stage_i_mult_i (riscv_mult_SHARED_DSP_MULT0_test_1)
+                                          9.990    6.926 6.69e+03   16.923   3.9
+  id_stage_i (riscv_id_stage_N_HWLP2_PULP_SECURE0_FPU0_APU0_SHARED_FP0_SHARED_DSP_MULT0_SHARED_INT_DIV0_SHARED_FP_DIVSQRT0_WAPUTYPE0_APU_NARGS_CPU3_APU_WOP_CPU6_APU_NDSFLAGS_CPU15_APU_NUSFLAGS_CPU5_test_1)
+                                         25.040  193.096 2.11e+04  218.157  50.1
+    registers_i (riscv_register_file_ADDR_WIDTH6_FPU0_test_1)
+                                          9.712  112.482 1.32e+04  122.207  28.1
+1

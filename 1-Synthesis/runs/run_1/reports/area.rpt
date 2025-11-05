@@ -1,0 +1,49 @@
+ 
+****************************************
+Report : area
+Design : riscv_core
+Version: L-2016.03-SP1
+Date   : Sun Oct 19 19:16:32 2025
+****************************************
+
+Library(s) Used:
+
+    saed14rvt_ss0p6vm40c (File: /opt/PDK/PDK/SAED14nm_PDK_12142021/SAED14nm_EDK_06052019/stdcell_rvt/db_nldm/saed14rvt_ss0p6vm40c.db)
+
+Number of ports:                         2480
+Number of nets:                         25336
+Number of cells:                        22397
+Number of combinational cells:          20193
+Number of sequential cells:              2199
+Number of macros/black boxes:               0
+Number of buf/inv:                       4113
+Number of references:                      61
+
+Combinational area:               6743.027898
+Buf/Inv area:                      797.823594
+Noncombinational area:            2831.610089
+Macro/Black Box area:                0.000000
+Net Interconnect area:           20941.083001
+
+Total cell area:                  9574.637987
+Total area:                      30515.720987
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+riscv_core                        9574.6380    100.0   914.2404   403.1076  0.0000  riscv_core
+ex_stage_i_alu_i                  1186.1016     12.4  1048.3284   137.7732  0.0000  riscv_alu_SHARED_INT_DIV0_FPU0_test_1
+ex_stage_i_mult_i                 1763.5680     18.4  1758.4176     5.1504  0.0000  riscv_mult_SHARED_DSP_MULT0_test_1
+id_stage_i                        4719.4536     49.3   998.6004   753.3348  0.0000  riscv_id_stage_N_HWLP2_PULP_SECURE0_FPU0_APU0_SHARED_FP0_SHARED_DSP_MULT0_SHARED_INT_DIV0_SHARED_FP_DIVSQRT0_WAPUTYPE0_APU_NARGS_CPU3_APU_WOP_CPU6_APU_NDSFLAGS_CPU15_APU_NUSFLAGS_CPU5_test_1
+id_stage_i/registers_i            2967.5184     31.0  1690.2192  1277.2992  0.0000  riscv_register_file_ADDR_WIDTH6_FPU0_test_1
+if_stage_i_prefetch_32_prefetch_buffer_i_fifo_i
+                                   588.1668      6.1   333.2220   254.9448  0.0000  riscv_fetch_fifo_test_1
+--------------------------------  ---------  -------  ---------  ---------  ------  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Total                                                 6743.0279  2831.6101  0.0000
+
+1
